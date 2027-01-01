@@ -115,7 +115,7 @@ export const REST: Record<number, VocabWord[]> = {
     line("ch6-al-devar", "עַל־דְּבַר", "because of, on account of", [m("עַל־דְּבַר"), t(" שָׂרַי")], "because of Sarai", "עַל־דְּבַר שָׂרַי", "Gen 12:17"),
   ],
   7: [
-    line("ch7-echad", "אֶחָד", "one", [t("יוֹם "), m("אֶחָד")], "one day", "יוֹם אֶחָד", "Gen 1:5"),
+    line("ch7-echad", "אֶחָד", "one (m). Feminine אַחַת", [t("יוֹם "), m("אֶחָד")], "one day", "יוֹם אֶחָד", "Gen 1:5"),
     line("ch7-dal", "דַּל", "poor, weak", [t("מֵעָפָר "), m("דָּל")], "the poor from the dust", "מֵעָפָר דָּל", "1 Sam 2:8"),
     line("ch7-yafeh", "יָפֶה", "beautiful", [t("הִנָּךְ "), m("יָפָה")], "you are beautiful", "הִנָּךְ יָפָה", "Song 4:1"),
     line("ch7-qasheh", "קָשֶׁה", "hard, difficult", [t("עֲבֹדָה "), m("קָשָׁה")], "hard labor", "עֲבֹדָה קָשָׁה", "Exod 1:14"),
